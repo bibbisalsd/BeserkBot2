@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BESERK &mdash; BrainXArk v015</title>
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+
+<!-- CSS Modules -->
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/nav.css">
+<link rel="stylesheet" href="css/hero.css">
+<link rel="stylesheet" href="css/content.css">
+<link rel="stylesheet" href="css/overview.css">
+<link rel="stylesheet" href="css/changelog.css">
+<link rel="stylesheet" href="css/features.css">
+<link rel="stylesheet" href="css/modules.css">
+<link rel="stylesheet" href="css/architecture.css">
+<link rel="stylesheet" href="css/instructions.css">
+<link rel="stylesheet" href="css/videos.css">
+<link rel="stylesheet" href="css/faq.css">
+<link rel="stylesheet" href="css/rep.css">
+<link rel="stylesheet" href="css/contact.css">
+<link rel="stylesheet" href="css/footer.css">
+<link rel="stylesheet" href="css/buttons.css">
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<!-- NAVIGATION                                              -->
+<!-- ═══════════════════════════════════════════════════════ -->
+
+<nav class="top-bar">
+  <a href="#" class="brand">BESERK</a>
+  <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Dropdown Navigation -->
+<div class="nav-dropdown" id="navDropdown">
+  <a href="#overview">Overview</a>
+  <a href="#changelog">Changelog</a>
+  <a href="#videos">Videos</a>
+  <a href="#features">Features</a>
+  <a href="#modules">Modules</a>
+  <a href="#architecture">Architecture</a>
+  <a href="#instructions">Setup</a>
+  <a href="#faq">FAQ</a>
+  <a href="#rep">+Rep</a>
+  <a href="#contact">Contact</a>
+</div>
+<div class="nav-overlay" id="navOverlay" onclick="toggleMenu()"></div>
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<!-- HERO                                                    -->
+<!-- ═══════════════════════════════════════════════════════ -->
+
+<div class="hero-grain"></div>
+
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <div class="hero-tag">CarbonX Plugin System</div>
+    <h1 class="hero-title">BrainXArk</h1>
+    <p class="hero-subtitle">2v2 meta-controller &mdash; handoff planning, latency compensation, shot & pass intent</p>
+    <span class="hero-version">v015 &mdash; by Beserk</span>
+
+    <div class="hero-actions">
+      <a class="dl-btn" id="heroDownload" href="javascript:void(0)" onclick="downloadZip()">
+        <svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        Subscribe & Download
+      </a>
+    </div>
+    <div class="dl-size">Monthly subscription via Stripe &mdash; instant license + protected download</div>
+    <div class="dl-size"><a href="/lookup">Already purchased? Retrieve your download</a></div>
+  </div>
+  <div class="scroll-cue">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<!-- MAIN CONTENT                                            -->
+<!-- ═══════════════════════════════════════════════════════ -->
+
+<div class="content">
+
+  <!-- ═══ OVERVIEW ═══ -->
+  <div id="overview" class="reveal">
+    <span class="section-label">001 &mdash; Identity</span>
+    <h2 class="section-title">Plugin Overview</h2>
+  </div>
+
+  <div class="meta-grid reveal reveal-delay-1">
+    <div class="meta-cell">
+      <div class="meta-label">Plugin Name</div>
+      <div class="meta-value">BrainXArk</div>
+    </div>
+    <div class="meta-cell">
+      <div class="meta-label">Version</div>
+      <div class="meta-value mono red">v015</div>
+    </div>
+    <div class="meta-cell">
+      <div class="meta-label">Author</div>
+      <div class="meta-value">Beserk</div>
+    </div>
+    <div class="meta-cell">
+      <div class="meta-label">Mode</div>
+      <div class="meta-value mono">2v2 Meta</div>
+    </div>
+    <div class="meta-cell">
+      <div class="meta-label">FSM States</div>
+      <div class="meta-value mono">5</div>
+    </div>
+    <div class="meta-cell">
+      <div class="meta-label">Modules</div>
+      <div class="meta-value mono">14</div>
+    </div>
+    <div class="meta-cell">
+      <div class="meta-label">Brain Bot</div>
+      <div class="meta-value mono">Brainbot</div>
+    </div>
+    <div class="meta-cell">
+      <div class="meta-label">Ark Bot</div>
+      <div class="meta-value mono">Arkangel</div>
+    </div>
+  </div>
+
+  <!-- ═══ CHANGELOG ═══ -->
+  <div id="changelog" class="reveal">
+    <span class="section-label">002 &mdash; What's New</span>
+    <h2 class="section-title">Changelog</h2>
+  </div>
+
+  <div class="changelog reveal reveal-delay-1">
+    <div class="changelog-header">
+      <span class="changelog-badge">v015</span>
+      <span class="changelog-title">Latest Release</span>
+    </div>
+    <div class="changelog-body">
+      <div class="changelog-item">
+        <span class="cl-tag new">NEW</span>
+        <span class="cl-text"><strong>Touch Ownership System</strong> &mdash; Ball touches are now classified as self, teammate, opponent, or contested using velocity deltas, direction matching, and a recency window. Confidence decays over time for accurate real-time attribution.</span>
+      </div>
+      <div class="changelog-item">
+        <span class="cl-tag new">NEW</span>
+        <span class="cl-text"><strong>Possession State Machine</strong> &mdash; Full state machine tracking possession across ticks using touch ownership, distance, opponent ETA, threat level, and teammate status. Feeds directly into the decision policy.</span>
+      </div>
+      <div class="changelog-item">
+        <span class="cl-tag new">NEW</span>
+        <span class="cl-text"><strong>Field Predictor</strong> &mdash; Per-car kinematic arrival estimation with contact probability scoring. Calculates trajectory danger toward own goal, arrival advantage, and urgent save detection.</span>
+      </div>
+      <div class="changelog-item">
+        <span class="cl-tag new">NEW</span>
+        <span class="cl-text"><strong>Teammate Comms</strong> &mdash; Callout system that broadcasts role, intent, and possession status including "Shooting!", "Passing!", "I'm last!", "Ball's loose!", and more.</span>
+      </div>
+      <div class="changelog-item">
+        <span class="cl-tag new">NEW</span>
+        <span class="cl-text"><strong>Kickoff Classifier</strong> &mdash; Post-kickoff outcome detection: won clean, neutral dead, lost to corner, lost to net, cheat possession, or scramble. Informs early-game decision policy.</span>
+      </div>
+      <div class="changelog-item">
+        <span class="cl-tag new">NEW</span>
+        <span class="cl-text"><strong>Trajectory Danger Score</strong> &mdash; Forward-simulates ball path toward own goal with configurable horizon and step count to quantify defensive urgency.</span>
+      </div>
+      <div class="changelog-item">
+        <span class="cl-tag improved">IMPROVED</span>
+        <span class="cl-text"><strong>Decision Policy FSM</strong> &mdash; Now includes EV gating, quality floors, score differential awareness, overtime logic, and intent-specific transition rules.</span>
+      </div>
+      <div class="changelog-item">
+        <span class="cl-tag improved">IMPROVED</span>
+        <span class="cl-text"><strong>Handoff Planner</strong> &mdash; Enhanced shot/pass intent scoring with opponent position awareness and teammate velocity-based pass lane evaluation.</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ═══ VIDEOS ═══ -->
+  <div id="videos" class="reveal">
+    <span class="section-label">003 &mdash; Gameplay</span>
+    <h2 class="section-title">Videos</h2>
+  </div>
+
+  <div class="videos-grid">
+    <div class="video-card reveal">
+      <video autoplay muted loop playsinline>
+        <source src="videos/clip-1.mp4" type="video/mp4">
+      </video>
+      <div class="video-caption">Gameplay clip 1</div>
+    </div>
+    <div class="video-card reveal reveal-delay-1">
+      <video autoplay muted loop playsinline>
+        <source src="videos/clip-2.mp4" type="video/mp4">
+      </video>
+      <div class="video-caption">Gameplay clip 2</div>
+    </div>
+    <div class="video-card reveal">
+      <video autoplay muted loop playsinline>
+        <source src="videos/clip-3.mp4" type="video/mp4">
+      </video>
+      <div class="video-caption">Gameplay clip 3</div>
+    </div>
+    <div class="video-card reveal reveal-delay-1">
+      <video autoplay muted loop playsinline>
+        <source src="videos/clip-4.mp4" type="video/mp4">
+      </video>
+      <div class="video-caption">Gameplay clip 4</div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ═══ FEATURES ═══ -->
+  <div id="features" class="reveal">
+    <span class="section-label">004 &mdash; Capabilities</span>
+    <h2 class="section-title">Core Features</h2>
+  </div>
+
+  <div class="features-grid">
+    <div class="feature-card reveal" data-num="01">
+      <div class="feature-name">Handoff Planning</div>
+      <div class="feature-desc">Computes shot and pass intent with target selection and switch timing. Evaluates handoff quality with confidence scoring and intent-specific transitions between Brainbot and Arkangel.</div>
+    </div>
+    <div class="feature-card reveal reveal-delay-1" data-num="02">
+      <div class="feature-name">Latency Compensation</div>
+      <div class="feature-desc">EWMA-based switch latency tracker that measures confirm and settle times. Dynamically adjusts switch lead timing with configurable safety margins to ensure clean bot transitions.</div>
+    </div>
+    <div class="feature-card reveal" data-num="03">
+      <div class="feature-name">Touch Ownership</div>
+      <div class="feature-desc">Classifies ball touches as self, teammate, opponent, or contested using velocity deltas, direction matching, and a recency window. Confidence decays over time for accurate real-time attribution.</div>
+    </div>
+    <div class="feature-card reveal reveal-delay-1" data-num="04">
+      <div class="feature-name">Possession State Machine</div>
+      <div class="feature-desc">Tracks possession state across ticks using touch ownership, distance to ball, opponent ETA, threat level, and teammate status. Feeds directly into the decision policy evaluation.</div>
+    </div>
+    <div class="feature-card reveal" data-num="05">
+      <div class="feature-name">Decision Policy FSM</div>
+      <div class="feature-desc">Five-state finite state machine &mdash; IDLE, TRACK, STAGE_SETUP, COMMIT_SWITCH, ARK_ACTIVE &mdash; with EV gating, quality floors, and kickoff outcome classification for precise mode transitions.</div>
+    </div>
+    <div class="feature-card reveal reveal-delay-1" data-num="06">
+      <div class="feature-name">Opponent Awareness</div>
+      <div class="feature-desc">Infers opponent context including shadow distance, pre-jump detection, nearest opponent ETA, threat levels, and positional tracking for all opposing players on the field.</div>
+    </div>
+    <div class="feature-card full reveal" data-num="07">
+      <div class="feature-name">Field Predictor</div>
+      <div class="feature-desc">Per-car kinematic arrival estimation with contact probability scoring. Calculates trajectory danger toward own goal, arrival advantage over opponents, and urgent save detection with configurable horizon and step parameters.</div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ═══ MODULES ═══ -->
+  <div id="modules" class="reveal">
+    <span class="section-label">005 &mdash; Structure</span>
+    <h2 class="section-title">Module Breakdown</h2>
+  </div>
+
+  <div class="module-list">
+    <div class="module-item reveal">
+      <span class="module-name">brainxark_core.py</span>
+      <span class="module-size">32 KB</span>
+      <span class="module-desc">Main tick loop, air-touch detection, switch orchestration, state management</span>
+    </div>
+    <div class="module-item reveal">
+      <span class="module-name">decision_policy.py</span>
+      <span class="module-size">34 KB</span>
+      <span class="module-desc">3-stage handoff FSM with intent transitions, EV gating, and kickoff classifier</span>
+    </div>
+    <div class="module-item reveal">
+      <span class="module-name">handoff_planner.py</span>
+      <span class="module-size">17 KB</span>
+      <span class="module-desc">Shot/pass intent scoring, target selection, switch timing computation</span>
+    </div>
+    <div class="module-item reveal">
+      <span class="module-name">geometry.py</span>
+      <span class="module-size">23 KB</span>
+      <span class="module-desc">Vec3 operations, forward-from-rotation, trajectory danger scoring, target evaluation</span>
+    </div>
+    <div class="module-item reveal">
+      <span class="module-name">config.py</span>
+      <span class="module-size">16 KB</span>
+      <span class="module-desc">Environment-driven configuration with validation for all tunable parameters</span>
+    </div>
+    <div class="module-item reveal">
+      <span class="module-name">field_predictor.py</span>
+      <span class="module-size">5 KB</span>
+      <span class="module-desc">Per-car kinematic arrival and contact probability estimation</span>
+    </div>
+    <div class="module-item reveal">
+      <span class="module-name">opponent_awareness.py</span>
+      <span class="module-size">19 KB</span>
+      <span class="module-desc">Opponent threat, shadow, pre-jump, and ETA inference</span>
+    </div>
+    <div class="module-item reveal">
+      <span class="module-name">teammate_intent.py</span>
+      <span class="module-size">16 KB</span>
+      <span class="module-desc">Teammate approach detection, possession checks, and control estimation</span>
+    </div>
+    <div class="module-item reveal">
+      <span class="module-name">comms.py</span>
+      <span class="module-size">12 KB</span>
+      <span class="module-desc">Teammate communication and callout system</span>
+    </div>
+    <div class="module-item reveal">
+      <span class="module-name">switch_transport.py</span>
+      <span class="module-size">13 KB</span>
+      <span class="module-desc">Bot controller integration for verified switch execution</span>
+    </div>
+    <div class="module-item reveal">
+      <span class="module-name">switch_latency.py</span>
+      <span class="module-size">10 KB</span>
+      <span class="module-desc">EWMA latency tracker with confirm/settle measurement</span>
+    </div>
+    <div class="module-item reveal">
+      <span class="module-name">possession.py</span>
+      <span class="module-size">9 KB</span>
+      <span class="module-desc">Possession state machine with multi-signal tracking</span>
+    </div>
+    <div class="module-item reveal">
+      <span class="module-name">role_model.py</span>
+      <span class="module-size">7 KB</span>
+      <span class="module-desc">Role inference with cover angle thresholds</span>
+    </div>
+    <div class="module-item reveal">
+      <span class="module-name">diagnostics.py</span>
+      <span class="module-size">5 KB</span>
+      <span class="module-desc">Logging, counters, cooldown deduplication, match summary dumps</span>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ═══ ARCHITECTURE ═══ -->
+  <div id="architecture" class="reveal">
+    <span class="section-label">006 &mdash; Flow</span>
+    <h2 class="section-title">Architecture</h2>
+  </div>
+
+  <div class="arch-block reveal"><span class="cm">// BrainXArk v015 &mdash; Tick Pipeline</span>
+
+<span class="hl">game_tick_packet</span> <span class="ar">&#8594;</span> packet_set()
+    <span class="ar">&#9474;</span>
+    <span class="ar">&#9500;&#9472;</span> <span class="hl">on_tick()</span>
+    <span class="ar">&#9474;   &#9500;&#9472;</span> finalize pending switch
+    <span class="ar">&#9474;   &#9500;&#9472;</span> airborne tracking
+    <span class="ar">&#9474;   &#9500;&#9472;</span> air-touch detection <span class="ar">&#8594;</span> <span class="hl">touch ownership</span>
+    <span class="ar">&#9474;   &#9500;&#9472;</span> ark settle detection <span class="ar">&#8594;</span> latency tracker
+    <span class="ar">&#9474;   &#9474;</span>
+    <span class="ar">&#9474;   &#9500;&#9472;</span> <span class="hl">infer_teammate_intent()</span>
+    <span class="ar">&#9474;   &#9500;&#9472;</span> <span class="hl">infer_opponent_context()</span>
+    <span class="ar">&#9474;   &#9500;&#9472;</span> <span class="hl">infer_role()</span>
+    <span class="ar">&#9474;   &#9474;</span>
+    <span class="ar">&#9474;   &#9500;&#9472;</span> <span class="hl">possession.update()</span>
+    <span class="ar">&#9474;   &#9500;&#9472;</span> touch ownership decay
+    <span class="ar">&#9474;   &#9500;&#9472;</span> <span class="hl">field_predictor.predict()</span>
+    <span class="ar">&#9474;   &#9500;&#9472;</span> trajectory_danger_score()
+    <span class="ar">&#9474;   &#9474;</span>
+    <span class="ar">&#9474;   &#9500;&#9472;</span> <span class="hl">handoff_planner.plan()</span>
+    <span class="ar">&#9474;   &#9474;   &#9500;&#9472;</span> shot intent scoring
+    <span class="ar">&#9474;   &#9474;   &#9500;&#9472;</span> pass intent scoring
+    <span class="ar">&#9474;   &#9474;   &#9492;&#9472;</span> target selection
+    <span class="ar">&#9474;   &#9474;</span>
+    <span class="ar">&#9474;   &#9500;&#9472;</span> build TickContext
+    <span class="ar">&#9474;   &#9500;&#9472;</span> <span class="hl">policy.evaluate(ctx)</span>
+    <span class="ar">&#9474;   &#9474;   &#9500;&#9472;</span> FSM: IDLE <span class="ar">&#8594;</span> TRACK <span class="ar">&#8594;</span> STAGE <span class="ar">&#8594;</span> COMMIT
+    <span class="ar">&#9474;   &#9474;   &#9492;&#9472;</span> decision: SWITCH_ARK | ABORT_TO_BRAIN | NOOP
+    <span class="ar">&#9474;   &#9474;</span>
+    <span class="ar">&#9474;   &#9500;&#9472;</span> execute switch / abort
+    <span class="ar">&#9474;   &#9492;&#9472;</span> <span class="hl">comms.update()</span> <span class="cm">// teammate callouts</span>
+    <span class="ar">&#9474;</span>
+    <span class="ar">&#9492;&#9472;</span> return controller_state</div>
+
+  <div class="divider"></div>
+
+  <!-- ═══ INSTRUCTIONS ═══ -->
+  <div id="instructions" class="reveal">
+    <span class="section-label">007 &mdash; Setup</span>
+    <h2 class="section-title">Instructions</h2>
+  </div>
+
+  <div class="instructions">
+    <div class="step-list">
+
+      <div class="step reveal">
+        <div class="step-num">1</div>
+        <div class="step-body">
+          <div class="step-title">Extract the Plugin</div>
+          <div class="step-text">Purchase access, then download and extract the <span class="step-code">brainxark_v015.zip</span> file. You should see a folder called <span class="step-code">brainxark_payload</span> and a file called <span class="step-code">plugin_brainxark.py</span> at the root level.</div>
+          <div style="margin-top: 16px;">
+            <a class="dl-btn-ghost dl-btn" href="javascript:void(0)" onclick="downloadZip()">
+              <svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Subscribe & Download brainxark_v015.zip
+            </a>
+            <div class="dl-size" style="text-align: left;">Includes encrypted payload + runtime license validation</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="step reveal">
+        <div class="step-num">2</div>
+        <div class="step-body">
+          <div class="step-title">Paste into Plugins Folder</div>
+          <div class="step-text">Copy the entire extracted contents into your CarbonBot plugins directory. The path should look like:</div>
+          <div class="step-code">CarbonBot / 2.3.5 / plugins /</div>
+          <div class="step-text" style="margin-top: 16px;">Your plugins folder should look exactly like this:</div>
+          <div class="step-screenshots">
+            <div>
+              <img class="step-img" src="images/step-plugins.jpg" alt="Plugins folder structure">
+              <div class="step-img-caption">Plugins root &mdash; folder + entry point</div>
+            </div>
+            <div>
+              <img class="step-img" src="images/step-modules.jpg" alt="BrainXArk module folder">
+              <div class="step-img-caption">brainxark/ &mdash; all 14 modules</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="step reveal">
+        <div class="step-num">3</div>
+        <div class="step-body">
+          <div class="step-title">Bind Keybinds</div>
+          <div class="step-text">In CarbonBot, bind the following keys for bot switching:</div>
+          <div style="display: flex; gap: 32px; flex-wrap: wrap; margin-top: 8px;">
+            <div>
+              <span class="keybind">E</span>
+              <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--accent2); margin-left: 8px;">&#8594; Arkangel</span>
+            </div>
+            <div>
+              <span class="keybind">F</span>
+              <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--accent2); margin-left: 8px;">&#8594; Brainbot <span style="color: var(--dim);">(fallback only)</span></span>
+            </div>
+          </div>
+          <div class="step-text" style="margin-top: 16px; color: var(--dim); font-style: italic;">The plugin handles switching automatically. The F keybind is a manual fallback in case you need to force-switch back to Brainbot.</div>
+        </div>
+      </div>
+
+      <div class="step reveal">
+        <div class="step-num">4</div>
+        <div class="step-body">
+          <div class="step-title">Launch & Verify</div>
+          <div class="step-text">Start CarbonBot and load into a game. You should see the initialization log confirming the plugin loaded correctly, followed by comms callouts during gameplay:</div>
+          <div class="step-screenshots">
+            <div>
+              <div class="console-preview">
+                <div class="console-bar">
+                  <span class="console-dot r"></span>
+                  <span class="console-dot y"></span>
+                  <span class="console-dot g"></span>
+                  <span>Console &mdash; Init</span>
+                </div>
+                <div class="console-body">
+                  <img src="images/console-init.jpg" alt="Console init log">
+                </div>
+              </div>
+              <div class="step-img-caption">Successful initialization</div>
+            </div>
+            <div>
+              <div class="console-preview">
+                <div class="console-bar">
+                  <span class="console-dot r"></span>
+                  <span class="console-dot y"></span>
+                  <span class="console-dot g"></span>
+                  <span>Console &mdash; Comms</span>
+                </div>
+                <div class="console-body">
+                  <img src="images/console-comms.jpg" alt="Comms callouts">
+                </div>
+              </div>
+              <div class="step-img-caption">Live comms callouts</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ═══ FAQ ═══ -->
+  <div id="faq" class="reveal">
+    <span class="section-label">008 &mdash; FAQ</span>
+    <h2 class="section-title">Frequently Asked Questions</h2>
+  </div>
+
+  <div class="faq-container reveal">
+
+    <div class="faq-item">
+      <button class="faq-question" aria-expanded="false">
+        <span class="faq-q-text">What is BrainXArk?</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>BrainXArk is a 2v2 meta-controller plugin for CarbonBot that manages handoffs between two bots &mdash; Brainbot and Arkangel. It handles shot/pass intent planning, latency compensation, possession tracking, and teammate communication to optimize 2v2 gameplay.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" aria-expanded="false">
+        <span class="faq-q-text">How do I install BrainXArk?</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Use the Subscribe & Download button, complete Stripe checkout, then download the brainxark_v015.zip file from your success page or lookup page. Extract it and paste the contents into CarbonBot / 2.3.5 / plugins /. Add your license key via BRAINXARK_LICENSE_KEY or brainxark_license.json, then launch a game.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" aria-expanded="false">
+        <span class="faq-q-text">Does it work with 1v1, 3v3, or other modes?</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>BrainXArk is specifically designed for 2v2 gameplay. The decision policy, possession tracking, and teammate communication systems are all optimized for the two-bot coordination model. It will not function correctly in 1v1 or 3v3 modes.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" aria-expanded="false">
+        <span class="faq-q-text">Is it safe to use?</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>BrainXArk is a plugin for CarbonBot and operates within that framework. It does not modify game files or inject code into Rocket League. As with any bot plugin, use it at your own discretion and within the terms of the platform you are playing on.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" aria-expanded="false">
+        <span class="faq-q-text">How do I update to a new version?</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Delete the old brainxark folder and plugin_brainxark.py from your plugins directory, then extract the new version in the same location. Your keybinds and CarbonBot configuration do not need to change between versions.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" aria-expanded="false">
+        <span class="faq-q-text">What CarbonBot version is required?</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>BrainXArk v015 is designed for CarbonBot 2.3.5. It may work with other versions but has only been tested and verified on 2.3.5.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" aria-expanded="false">
+        <span class="faq-q-text">How does the subscription work?</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>BrainXArk uses a monthly subscription through Stripe. After completing checkout you receive a license key and a protected download link instantly. Your license remains active for the duration of each billing period and renews automatically unless cancelled.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" aria-expanded="false">
+        <span class="faq-q-text">Can I use my license on multiple machines?</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Each license is locked to a single machine activation. Once activated on a device, it cannot be used on another machine simultaneously. If you need to switch machines, contact support on Discord to request an activation reset.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" aria-expanded="false">
+        <span class="faq-q-text">What happens if my subscription expires?</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>When your subscription lapses the plugin will stop validating your license key on the next check. The plugin will cease to function until you resubscribe. Once you renew, your existing license key reactivates automatically &mdash; no reinstallation required.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" aria-expanded="false">
+        <span class="faq-q-text">How do I retrieve my license key?</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Visit the <a href="/lookup">license lookup page</a> and enter the email address you used during checkout. Your license key and a fresh download link will be sent to that email. You can also find your key in the original confirmation email from your purchase.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" aria-expanded="false">
+        <span class="faq-q-text">Does BrainXArk work with other bots besides CarbonBot?</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>No. BrainXArk is built specifically for the CarbonBot plugin framework and relies on its controller API, tick pipeline, and bot-switching transport layer. It is not compatible with other bot frameworks.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" aria-expanded="false">
+        <span class="faq-q-text">I&rsquo;m getting a license validation error &mdash; what do I do?</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>First, make sure you have an active internet connection &mdash; the plugin needs to reach the validation server. Verify your license key is set correctly in the BRAINXARK_LICENSE_KEY environment variable or brainxark_license.json file. If the issue persists, your subscription may have lapsed or your activation may need resetting. Reach out on Discord for help.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ═══ REPUTATION ═══ -->
+  <div id="rep" class="reveal">
+    <span class="section-label">009 &mdash; Reputation</span>
+    <h2 class="section-title">+Rep</h2>
+  </div>
+
+  <div class="rep-grid">
+    <div class="rep-card reveal">
+      <img class="rep-img" src="images/rep/rep-1.png" alt="User testimonial" loading="lazy">
+    </div>
+    <div class="rep-card reveal reveal-delay-1">
+      <img class="rep-img" src="images/rep/rep-2.png" alt="User testimonial" loading="lazy">
+    </div>
+    <div class="rep-card reveal">
+      <img class="rep-img" src="images/rep/rep-3.png" alt="User testimonial" loading="lazy">
+    </div>
+    <div class="rep-card reveal reveal-delay-1">
+      <img class="rep-img" src="images/rep/rep-4.png" alt="User testimonial" loading="lazy">
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ═══ CONTACT ═══ -->
+  <div id="contact" class="reveal">
+    <span class="section-label">010 &mdash; Contact</span>
+    <h2 class="section-title">Get in Touch</h2>
+  </div>
+
+  <div class="contact-section reveal">
+    <p style="font-family: 'EB Garamond', serif; font-size: 17px; color: var(--accent2); margin-bottom: 32px; font-style: italic;">Questions, bugs, or feature requests &mdash; reach out on Discord.</p>
+    <div class="discord-tag" onclick="copyDiscord()" title="Click to copy">@bxserkk</div>
+  </div>
+
+</div>
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<!-- FOOTER                                                  -->
+<!-- ═══════════════════════════════════════════════════════ -->
+
+<footer class="footer">
+  <div class="footer-brand">BESERK</div>
+  <div class="footer-sub">BrainXArk v015 &mdash; 2v2 Meta-Controller Plugin</div>
+</footer>
+
+<!-- TOAST -->
+<div class="copy-toast" id="toast">COPIED TO CLIPBOARD</div>
+
+<!-- Scripts -->
+<script src="js/download.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
+
+
+

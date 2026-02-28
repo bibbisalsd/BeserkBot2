@@ -1,0 +1,18 @@
+/* ── CSS VARIABLES & FONTS ──────────────────────────────── */
+
+:root {
+  --bg: #0a0a0a;
+  --panel: rgba(12,12,12,0.92);
+  --panel-solid: #0e0e0e;
+  --border: rgba(255,255,255,0.08);
+  --border-hover: rgba(255,255,255,0.2);
+  --accent: #e8e8e8;
+  --accent2: #8a8a8a;
+  --text: #b0b0b0;
+  --dim: #555;
+  --white: #f0f0f0;
+  --red: #8b2525;
+  --red-glow: #a83333;
+  --red-dim: #5a1a1a;
+  --red-subtle: rgba(139,37,37,0.15);
+}

@@ -1,0 +1,100 @@
+/* ── VIDEOS SECTION ─────────────────────────────────────── */
+
+.videos-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 100px;
+}
+
+@media (max-width: 700px) {
+  .videos-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.video-card {
+  border: 1px solid var(--border);
+  background: var(--panel);
+  overflow: hidden;
+  position: relative;
+  transition: border-color 0.4s, transform 0.3s, box-shadow 0.4s;
+}
+
+.video-card:hover {
+  border-color: var(--red-dim);
+  transform: translateY(-2px);
+  box-shadow: 0 0 24px rgba(139,37,37,0.15);
+}
+
+/* Red glow line at top on hover */
+.video-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--red-dim), transparent);
+  opacity: 0;
+  transition: opacity 0.4s;
+  z-index: 1;
+}
+
+.video-card:hover::before {
+  opacity: 1;
+}
+
+.video-card video {
+  width: 100%;
+  display: block;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  filter: brightness(0.88);
+  transition: filter 0.3s;
+}
+
+.video-card:hover video {
+  filter: brightness(1);
+}
+
+/* Placeholder shown when no video source loads */
+.video-placeholder {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: var(--panel-solid);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.video-placeholder svg {
+  width: 32px;
+  height: 32px;
+  stroke: var(--dim);
+  fill: none;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.video-placeholder span {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--dim);
+}
+
+.video-caption {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--dim);
+  padding: 12px 16px;
+  border-top: 1px solid var(--border);
+}

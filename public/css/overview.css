@@ -1,0 +1,43 @@
+/* ── META INFO GRID ─────────────────────────────────────── */
+
+.meta-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1px;
+  background: var(--border);
+  margin-bottom: 100px;
+  border: 1px solid var(--border);
+}
+
+.meta-cell {
+  background: var(--panel-solid);
+  padding: 32px 28px;
+  transition: background 0.3s;
+}
+
+.meta-cell:hover { background: #141414; }
+
+.meta-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: var(--dim);
+  margin-bottom: 12px;
+}
+
+.meta-value {
+  font-family: 'Cinzel', serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--white);
+  letter-spacing: 0.05em;
+}
+
+.meta-value.mono {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.meta-value.red { color: var(--red); }

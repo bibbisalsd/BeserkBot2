@@ -1,0 +1,23 @@
+/* ── FOOTER ─────────────────────────────────────────────── */
+
+.footer {
+  text-align: center;
+  padding: 80px 20px;
+  border-top: 1px solid var(--border);
+}
+
+.footer-brand {
+  font-family: 'Cinzel', serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.4em;
+  color: var(--red);
+  margin-bottom: 12px;
+}
+
+.footer-sub {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  color: #333;
+}

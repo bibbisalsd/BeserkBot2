@@ -1,0 +1,72 @@
+/* ── CHANGELOG ──────────────────────────────────────────── */
+
+.changelog {
+  margin-bottom: 100px;
+  border: 1px solid var(--border);
+  background: var(--panel);
+}
+
+.changelog-header {
+  padding: 24px 32px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.changelog-badge {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  color: var(--red);
+  background: var(--red-subtle);
+  padding: 4px 12px;
+  border: 1px solid var(--red-dim);
+}
+
+.changelog-title {
+  font-family: 'Cinzel', serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--white);
+  letter-spacing: 0.06em;
+}
+
+.changelog-body {
+  padding: 28px 32px;
+}
+
+.changelog-item {
+  display: flex;
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+}
+
+.changelog-item:last-child { border-bottom: none; }
+
+.cl-tag {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  flex-shrink: 0;
+  height: fit-content;
+  margin-top: 2px;
+}
+
+.cl-tag.new { color: var(--red); border: 1px solid var(--red-dim); }
+.cl-tag.improved { color: var(--accent2); border: 1px solid rgba(255,255,255,0.1); }
+
+.cl-text {
+  font-family: 'EB Garamond', serif;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--text);
+}
+
+.cl-text strong {
+  color: var(--white);
+  font-weight: 600;
+}

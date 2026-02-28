@@ -1,0 +1,18 @@
+/* ── ARCHITECTURE ───────────────────────────────────────── */
+
+.arch-block {
+  border: 1px solid var(--border);
+  padding: 40px 36px;
+  background: var(--panel);
+  margin-bottom: 100px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  line-height: 2;
+  color: var(--dim);
+  white-space: pre-wrap;
+  overflow-x: auto;
+}
+
+.arch-block .hl { color: var(--white); }
+.arch-block .cm { color: #444; font-style: italic; }
+.arch-block .ar { color: var(--red); }
